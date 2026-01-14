@@ -1,0 +1,17 @@
+{
+  "name": "@boatr/api",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "echo 'API runs via SST dev (packages/infra)'",
+    "typecheck": "tsc -p tsconfig.json --noEmit"
+  },
+  "dependencies": {
+    "@boatr/core": "workspace:*"
+  },
+  "devDependencies": {
+    "@types/aws-lambda": "^8.10.149",
+    "typescript": "^5.6.3"
+  }
+}

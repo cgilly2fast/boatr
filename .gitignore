@@ -1,0 +1,23 @@
+node_modules
+.pnpm-store
+.DS_Store
+.env
+.env.*
+maps/
+
+# SST
+.sst
+
+# Expo
+.expo
+.expo-shared
+web-build
+
+# Builds
+.dist
+build
+dist
+
+# Logs
+npm-debug.log*
+pnpm-debug.log*

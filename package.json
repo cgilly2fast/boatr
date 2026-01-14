@@ -1,0 +1,19 @@
+{
+  "name": "boatr",
+  "private": true,
+  "version": "0.0.0",
+  "packageManager": "pnpm@9.15.4",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "dev": "pnpm -r dev",
+    "build": "pnpm -r build",
+    "lint": "pnpm -r lint",
+    "typecheck": "pnpm -r typecheck",
+    "sst:dev": "pnpm --filter @boatr/infra dev",
+    "sst:deploy": "pnpm --filter @boatr/infra deploy",
+    "mobile": "pnpm --filter @boatr/mobile start",
+    "api": "pnpm --filter @boatr/api dev"
+  }
+}
